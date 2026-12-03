@@ -16,6 +16,10 @@ Then open http://localhost:5173.
 
 Enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
 
+## Contributing
+
+Want to suggest a change? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## To do
 
 - Replace the `href="#"` links marked `data-placeholder` with links to the project and case-study pages.
