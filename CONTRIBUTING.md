@@ -6,7 +6,7 @@ Thanks for helping improve this portfolio! Suggestions, fixes and design ideas a
 
 | File | What to edit there |
 | --- | --- |
-| `index.html` | All text and sections (hero, projects, case studies, thesis, about, experience, education, toolkit, contact) |
+| `index.html` | All text and sections (hero, projects, case studies, thesis, about, experience, education, contact) |
 | `styles.css` | Colours, fonts, spacing and layout (colours are variables at the top under `:root`) |
 | `script.js` | Menu, scroll animations, nav colour that follows each section |
 | `assets/` | CV |
