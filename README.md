@@ -23,4 +23,3 @@ Want to suggest a change? See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## To do
 
 - Replace the `href="#"` links marked `data-placeholder` with links to the project and case-study pages.
-- Swap `assets/photo.png` for a higher-resolution portrait.

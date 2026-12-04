@@ -6,7 +6,7 @@
   <title>Zafar Kazi — Strategy &amp; Business Analyst, Energy Transition</title>
   <meta name="description" content="Zafar (Mohmmad) Kazi — MSc International Business Management student in Berlin. Strategy, market entry and decision tools for the energy transition." />
   <meta property="og:title" content="Zafar Kazi — Strategy for the energy transition" />
-  <meta property="og:description" content="Decision tools, simulators and strategy case studies on offshore wind, gas turbines and Europe's energy majors." />
+  <meta property="og:description" content="Decision tools and strategy case studies on offshore wind, gas turbines and Europe's energy majors." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2311140f'/><text x='50' y='66' font-size='48' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23c6f36b'>ZK</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,18 +18,16 @@
 
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a class="nav__brand" href="#top" aria-label="Zafar Kazi, back to top">
-        <span class="nav__mark">ZK</span>
-        <span class="nav__name">Zafar Kazi</span>
-      </a>
       <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <span></span><span></span>
       </button>
       <nav class="nav__links" id="nav-links" aria-label="Primary">
-        <a href="#work">Work</a>
+        <a href="#work">Projects</a>
         <a href="#cases">Case studies</a>
-        <a href="#research">Research</a>
+        <a href="#research">Thesis</a>
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a class="btn btn--small" href="#contact">Get in touch</a>
       </nav>
     </div>
@@ -37,265 +35,284 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero container">
-      <div class="hero__meta reveal">
-        <span>Portfolio '27</span>
-        <span class="pill"><i class="dot"></i>Open to strategy &amp; business analyst roles in energy</span>
-      </div>
-
-      <h1 class="hero__title reveal">
-        Strategy for the <em>energy transition</em>, built as tools you can actually use.
-      </h1>
-
-      <div class="hero__bottom">
-        <div class="hero__intro reveal">
-          <img class="avatar" src="assets/photo.png" alt="Portrait of Zafar Kazi" width="72" height="72" />
-          <p>
-            Hi, I'm Zafar. I'm finishing my MSc in International Business Management at UE Berlin
-            (graduating February 2027). I'm interested in how energy companies decide where to invest,
-            which markets to enter and how to compete as the industry changes. To explore those questions,
-            I build things.
-          </p>
-        </div>
+    <section class="band band--light hero" data-theme="light">
+      <div class="container">
+        <h1 class="hero__title reveal">
+          Strategy for the <em>energy transition</em>, built as tools you can actually use.
+        </h1>
         <div class="hero__cta reveal">
           <a class="btn" href="mailto:zafarkazi886@gmail.com">Email me</a>
           <a class="btn btn--ghost" href="assets/Mohmmad_Kazi_CV.pdf" target="_blank" rel="noopener">Download CV ↓</a>
         </div>
+        <a class="hero__scroll" href="#work" aria-label="Scroll to projects"><span></span>Scroll</a>
       </div>
-
-      <dl class="stats reveal">
-        <div><dt>€20.9B</dt><dd>renewable opportunity sized across Eastern Europe (RWE)</dd></div>
-        <div><dt>~11×</dt><dd>cheaper: prevention vs. repair in the Siemens Gamesa case</dd></div>
-        <div><dt>25</dt><dd>gas turbines monitored in the Torque prototype</dd></div>
-        <div><dt>2027</dt><dd>German offshore wind auction modelled in Bid Navigator</dd></div>
-      </dl>
     </section>
 
-    <!-- 01 FEATURED -->
-    <section class="section container" id="work">
-      <header class="section__head reveal">
-        <span class="section__num">01</span>
-        <span class="section__label">Featured project</span>
-      </header>
+    <!-- 01 PROJECTS -->
+    <section class="band band--dark" id="work" data-theme="dark">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2 class="section__title">Projects</h2>
+        </header>
 
-      <article class="feature reveal">
-        <div class="feature__body">
-          <span class="tag">Decision tool · Offshore wind</span>
-          <h2>Bid Navigator</h2>
-          <p class="lead">Should Ørsted bid in Germany's 2027 offshore wind auction, and if so, how high?</p>
-          <h3 class="eyebrow">Key highlights</h3>
-          <ul class="ticks">
-            <li>Scenario tool that tests whether Ørsted should enter the auction at all.</li>
-            <li>Compares bidding strategies against the auction's price cap.</li>
-            <li>Sets a clear walk-away price for a partnered bid.</li>
-          </ul>
-          <a class="link-arrow" href="#" data-placeholder>View project <span>→</span></a>
-        </div>
-        <div class="feature__visual" aria-hidden="true">
-          <div class="mock">
-            <div class="mock__bar"><i></i><i></i><i></i><span>bid-navigator</span></div>
-            <div class="mock__body">
-              <div class="mock__row"><span>Scenario</span><b>Partnered bid</b></div>
-              <div class="mock__row"><span>Price cap</span><b>Auction limit</b></div>
-              <div class="mock__chart">
-                <i style="--h:38%"></i><i style="--h:55%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i class="hi" style="--h:86%"></i><i style="--h:48%"></i>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__body">
+              <span class="feature__idx">P. 01</span>
+              <span class="tag">Decision tool · Offshore wind</span>
+              <h3>Bid Navigator</h3>
+              <p class="lead">Should Ørsted bid in Germany's 2027 offshore wind auction, and if so, how high?</p>
+              <h4 class="eyebrow">Key highlights</h4>
+              <ul class="ticks">
+                <li>Scenario tool that tests whether Ørsted should enter the auction at all.</li>
+                <li>Compares bidding strategies against the auction's price cap.</li>
+                <li>Sets a clear walk-away price for a partnered bid.</li>
+              </ul>
+              <a class="link-arrow" href="#" data-placeholder>View project <span>→</span></a>
+            </div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i><span>bid-navigator</span></div>
+                <div class="mock__body">
+                  <div class="mock__row"><span>Scenario</span><b>Partnered bid</b></div>
+                  <div class="mock__row"><span>Price cap</span><b>Auction limit</b></div>
+                  <div class="mock__chart">
+                    <i style="--h:38%"></i><i style="--h:55%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i class="hi" style="--h:86%"></i><i style="--h:48%"></i>
+                  </div>
+                  <div class="mock__row mock__row--accent"><span>Walk-away price</span><b>Set ✓</b></div>
+                </div>
               </div>
-              <div class="mock__row mock__row--accent"><span>Walk-away price</span><b>Set ✓</b></div>
+            </div>
+          </article>
+
+          <article class="feature feature--reverse reveal">
+            <div class="feature__body">
+              <span class="feature__idx">P. 02</span>
+              <span class="tag">AI prototype · Gas turbines</span>
+              <h3>Torque</h3>
+              <p class="lead">Turbine fleet intelligence: which gas turbines need attention first, and what should maintenance do about it?</p>
+              <h4 class="eyebrow">Key highlights</h4>
+              <ul class="ticks">
+                <li>Tracks the health of a 25-turbine gas fleet in one view.</li>
+                <li>Flags critical issues before they turn into outages.</li>
+                <li>Generates a maintenance work order for each flagged issue.</li>
+              </ul>
+              <a class="link-arrow" href="#" data-placeholder>View project <span>→</span></a>
+            </div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i><span>torque · fleet health</span></div>
+                <div class="mock__body">
+                  <div class="mock__row"><span>Fleet</span><b>25 turbines</b></div>
+                  <div class="fleet">
+                    <i></i><i></i><i></i><i class="warn"></i><i></i>
+                    <i></i><i class="crit"></i><i></i><i></i><i></i>
+                    <i></i><i></i><i class="warn"></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i class="crit"></i>
+                    <i></i><i class="warn"></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="fleet__legend"><span><i></i>Healthy</span><span><i class="warn"></i>Watch</span><span><i class="crit"></i>Critical</span></div>
+                  <div class="mock__row mock__row--accent"><span>Work orders</span><b>Generated ✓</b></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 CASE STUDIES -->
+    <section class="band band--paper" id="cases" data-theme="light">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2 class="section__title">Case studies</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card__company">Siemens Gamesa</span>
+            <h3>Onshore quality &amp; reliability</h3>
+            <p>Root causes of the 4.X/5.X onshore quality issues behind the €4.3B FY2023 net loss.</p>
+            <p class="card__figure"><strong>~€150M</strong> in prevention would have cost ~11× less than the €1.6B repair charge.</p>
+            <a class="link-arrow" href="#" data-placeholder>Read case <span>→</span></a>
+          </article>
+          <article class="card reveal">
+            <span class="card__company">RWE</span>
+            <h3>Renewable market entry, Eastern Europe</h3>
+            <p>Market sizing and a phased entry plan for RWE's expansion into Eastern European renewables.</p>
+            <p class="card__figure"><strong>€20.9B</strong> opportunity sized, with a three-phase, €3B entry roadmap.</p>
+            <a class="link-arrow" href="#" data-placeholder>Read case <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 THESIS -->
+    <section class="band band--accent" id="research" data-theme="accent">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2 class="section__title">Master's thesis</h2>
+        </header>
+
+        <div class="research reveal">
+          <p class="display">Does greenwashing cost a brand <em>trust</em>, and does it depend on where you live?</p>
+          <div class="research__body">
+            <p>
+              My thesis looks at how German and Indian consumers react to greenwashing (companies overstating
+              how environmentally friendly they are), and how that affects whether they trust a brand and buy from it.
+            </p>
+            <ul class="chips">
+              <li>Germany vs. India</li>
+              <li>Brand trust</li>
+              <li>Purchase intention</li>
+              <li>Consumer behaviour</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 ABOUT -->
+    <section class="band band--light" id="about" data-theme="light">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">04</span>
+          <h2 class="section__title">How I think</h2>
+        </header>
+
+        <p class="display reveal">A business strategist with a computer science background. <em>I don't just write the deck, I build the model behind it.</em></p>
+
+        <div class="principles">
+          <div class="principle reveal">
+            <span class="principle__key">A</span>
+            <h3>Decisions under uncertainty</h3>
+            <p>Energy bets play out over decades. I use scenarios, price caps and walk-away points to make the decision clear, not just the forecast.</p>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__key">B</span>
+            <h3>Build it to understand it</h3>
+            <p>A working tool forces every assumption into the open. Bid Navigator and Torque both started as questions.</p>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__key">C</span>
+            <h3>Numbers that tell a story</h3>
+            <p>A €1.6B repair bill against €150M of prevention is a statistic. Explaining why it happened is the strategy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 EXPERIENCE -->
+    <section class="band band--dark" id="experience" data-theme="dark">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">05</span>
+          <h2 class="section__title">Experience</h2>
+        </header>
+
+        <div class="timeline">
+          <div class="tl reveal">
+            <span class="tl__date">12/2024 — 07/2025</span>
+            <div>
+              <h3>Business Strategy Associate</h3>
+              <p class="tl__org">Square Productions · Remote</p>
+              <p>Supported business planning across 3 product lines, building competitor analyses and strategy decks used in leadership reviews. Coordinated deliverables for a 4-person team and reported progress to management weekly.</p>
+            </div>
+          </div>
+          <div class="tl reveal">
+            <span class="tl__date">06/2024 — 08/2024</span>
+            <div>
+              <h3>Product Management Fellowship</h3>
+              <p class="tl__org">NextLeap</p>
+            </div>
+          </div>
+          <div class="tl reveal">
+            <span class="tl__date">08/2023 — 09/2023</span>
+            <div>
+              <h3>Prompt Engineering Intern</h3>
+              <p class="tl__org">Analogica · Bangalore</p>
+              <p>Designed and tested 50+ LLM prompts for structured data extraction. Automated reporting workflows with LLMs, cutting manual data processing time by ~40%.</p>
             </div>
           </div>
         </div>
-      </article>
-    </section>
-
-    <!-- 02 SELECTED WORK -->
-    <section class="section container">
-      <header class="section__head reveal">
-        <span class="section__num">02</span>
-        <span class="section__label">Also built</span>
-      </header>
-
-      <div class="list">
-        <a class="list__item reveal" href="#" data-placeholder>
-          <span class="list__idx">P. 02</span>
-          <div class="list__main">
-            <h3>Torque — Turbine Fleet Intelligence</h3>
-            <p>An AI prototype that tracks the health of a 25-turbine gas fleet, flags critical issues and generates a maintenance work order for each one.</p>
-          </div>
-          <span class="list__tag">AI prototype</span>
-          <span class="list__arrow">→</span>
-        </a>
       </div>
     </section>
 
-    <!-- 03 CASE STUDIES -->
-    <section class="section container" id="cases">
-      <header class="section__head reveal">
-        <span class="section__num">03</span>
-        <span class="section__label">Strategy case studies</span>
-      </header>
+    <!-- 06 EDUCATION -->
+    <section class="band band--paper" id="education" data-theme="light">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">06</span>
+          <h2 class="section__title">Education</h2>
+        </header>
 
-      <div class="cards">
-        <article class="card reveal">
-          <span class="card__company">Siemens Gamesa</span>
-          <h3>Onshore quality &amp; reliability</h3>
-          <p>Root causes of the 4.X/5.X onshore quality issues behind the €4.3B FY2023 net loss.</p>
-          <p class="card__figure"><strong>~€150M</strong> in prevention would have cost ~11× less than the €1.6B repair charge.</p>
-          <a class="link-arrow" href="#" data-placeholder>Read case <span>→</span></a>
-        </article>
-        <article class="card reveal">
-          <span class="card__company">RWE</span>
-          <h3>Renewable market entry, Eastern Europe</h3>
-          <p>Market sizing and a phased entry plan for RWE's expansion into Eastern European renewables.</p>
-          <p class="card__figure"><strong>€20.9B</strong> opportunity sized, with a three-phase, €3B entry roadmap.</p>
-          <a class="link-arrow" href="#" data-placeholder>Read case <span>→</span></a>
-        </article>
-      </div>
-    </section>
-
-    <!-- 04 RESEARCH -->
-    <section class="section container" id="research">
-      <header class="section__head reveal">
-        <span class="section__num">04</span>
-        <span class="section__label">Master's thesis</span>
-      </header>
-
-      <div class="research reveal">
-        <h2 class="display">Does greenwashing cost a brand <em>trust</em>, and does it depend on where you live?</h2>
-        <div class="research__body">
-          <p>
-            My thesis looks at how German and Indian consumers react to greenwashing (companies overstating
-            how environmentally friendly they are), and how that affects whether they trust a brand and buy from it.
-          </p>
-          <ul class="chips">
-            <li>Germany vs. India</li>
-            <li>Brand trust</li>
-            <li>Purchase intention</li>
-            <li>Consumer behaviour</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 ABOUT / APPROACH -->
-    <section class="section container" id="about">
-      <header class="section__head reveal">
-        <span class="section__num">05</span>
-        <span class="section__label">How I think</span>
-      </header>
-
-      <h2 class="display reveal">A business strategist with a computer science background. <em>I don't just write the deck, I build the model behind it.</em></h2>
-
-      <div class="principles">
-        <div class="principle reveal">
-          <span class="principle__key">A</span>
-          <h3>Decisions under uncertainty</h3>
-          <p>Energy bets play out over decades. I use scenarios, price caps and walk-away points to make the decision clear, not just the forecast.</p>
-        </div>
-        <div class="principle reveal">
-          <span class="principle__key">B</span>
-          <h3>Build it to understand it</h3>
-          <p>A working tool forces every assumption into the open. Bid Navigator and Torque both started as questions.</p>
-        </div>
-        <div class="principle reveal">
-          <span class="principle__key">C</span>
-          <h3>Numbers that tell a story</h3>
-          <p>A €1.6B repair bill against €150M of prevention is a statistic. Explaining why it happened is the strategy.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 EXPERIENCE -->
-    <section class="section container">
-      <header class="section__head reveal">
-        <span class="section__num">06</span>
-        <span class="section__label">Experience &amp; education</span>
-      </header>
-
-      <div class="timeline">
-        <div class="tl reveal">
-          <span class="tl__date">09/2025 — 02/2027</span>
-          <div>
+        <div class="edu">
+          <article class="edu__item reveal">
+            <span class="edu__date">09/2025 — 02/2027</span>
             <h3>MSc International Business Management</h3>
-            <p class="tl__org">University of Europe for Applied Sciences, Berlin</p>
-            <p>Coursework: Scenario Planning, International Business Strategy, Global Economics, Data Analysis, Value Chain Management, Sales &amp; Marketing, Customer Centric Management.</p>
-          </div>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date">12/2024 — 07/2025</span>
-          <div>
-            <h3>Business Strategy Associate</h3>
-            <p class="tl__org">Square Productions · Remote</p>
-            <p>Supported business planning across 3 product lines, building competitor analyses and strategy decks used in leadership reviews. Coordinated deliverables for a 4-person team and reported progress to management weekly.</p>
-          </div>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date">06/2024 — 08/2024</span>
-          <div>
-            <h3>Product Management Fellowship</h3>
-            <p class="tl__org">NextLeap</p>
-          </div>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date">08/2023 — 09/2023</span>
-          <div>
-            <h3>Prompt Engineering Intern</h3>
-            <p class="tl__org">Analogica · Bangalore</p>
-            <p>Designed and tested 50+ LLM prompts for structured data extraction. Automated reporting workflows with LLMs, cutting manual data processing time by ~40%.</p>
-          </div>
-        </div>
-        <div class="tl reveal">
-          <span class="tl__date">09/2020 — 03/2024</span>
-          <div>
+            <p class="edu__org">University of Europe for Applied Sciences · Berlin</p>
+            <ul class="chips">
+              <li>Scenario Planning</li>
+              <li>International Business Strategy</li>
+              <li>Global Economics</li>
+              <li>Data Analysis</li>
+              <li>Value Chain Management</li>
+              <li>Sales &amp; Marketing</li>
+              <li>Customer Centric Management</li>
+            </ul>
+          </article>
+          <article class="edu__item reveal">
+            <span class="edu__date">09/2020 — 03/2024</span>
             <h3>B.E. Computer Science</h3>
-            <p class="tl__org">KLE Institute of Technology (VTU) · Hubballi, India</p>
-          </div>
+            <p class="edu__org">KLE Institute of Technology (VTU) · Hubballi, India</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 07 SKILLS -->
-    <section class="section container">
-      <header class="section__head reveal">
-        <span class="section__num">07</span>
-        <span class="section__label">Toolkit</span>
-      </header>
+    <!-- 07 TOOLKIT -->
+    <section class="band band--sand" data-theme="light">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">07</span>
+          <h2 class="section__title">Toolkit</h2>
+        </header>
 
-      <div class="skills">
-        <div class="skill reveal">
-          <h3>Strategy</h3>
-          <ul class="chips"><li>Scenario Planning</li><li>Financial Modelling</li><li>Energy Market Analysis</li></ul>
-        </div>
-        <div class="skill reveal">
-          <h3>Business</h3>
-          <ul class="chips"><li>Business Analysis</li><li>Market Sizing</li><li>Competitive Benchmarking</li><li>KPI Tracking</li></ul>
-        </div>
-        <div class="skill reveal">
-          <h3>AI &amp; Data</h3>
-          <ul class="chips"><li>LLM Workflows</li><li>Prompt Engineering</li><li>AI Prototyping</li><li>Power BI</li><li>Microsoft Suite</li></ul>
-        </div>
-        <div class="skill reveal">
-          <h3>Languages</h3>
-          <ul class="chips"><li>English — Fluent (C1, IELTS 7.5)</li><li>German — Elementary (A2)</li></ul>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>Strategy</h3>
+            <ul class="chips"><li>Scenario Planning</li><li>Financial Modelling</li><li>Energy Market Analysis</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Business</h3>
+            <ul class="chips"><li>Business Analysis</li><li>Market Sizing</li><li>Competitive Benchmarking</li><li>KPI Tracking</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>AI &amp; Data</h3>
+            <ul class="chips"><li>LLM Workflows</li><li>Prompt Engineering</li><li>AI Prototyping</li><li>Power BI</li><li>Microsoft Suite</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Languages</h3>
+            <ul class="chips"><li>English — Fluent (C1, IELTS 7.5)</li><li>German — Elementary (A2)</li></ul>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <!-- CONTACT -->
-  <footer class="contact" id="contact">
+  <footer class="band band--dark contact" id="contact" data-theme="dark">
     <div class="container">
-      <span class="section__num section__num--light">08</span>
+      <span class="section__num">08</span>
       <h2 class="contact__title">Let's talk about <em>energy strategy.</em></h2>
       <p class="contact__sub">Open to strategy and business analyst roles in energy, in Berlin and across Germany.</p>
       <div class="contact__links">
         <a class="btn btn--light" href="mailto:zafarkazi886@gmail.com">zafarkazi886@gmail.com</a>
-        <a class="btn btn--outline-light" href="https://www.linkedin.com/in/mohmmadkazi" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn--outline-light" href="assets/Mohmmad_Kazi_CV.pdf" target="_blank" rel="noopener">CV ↓</a>
-      </div>
-      <div class="contact__foot">
-        <span>© <span id="year">2026</span> Mohmmad (Zafar) Kazi</span>
-        <span>Berlin · <span id="berlin-time">--:--</span> local time</span>
-        <a href="#top">Back to top ↑</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/mohmmadkazi" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--ghost" href="assets/Mohmmad_Kazi_CV.pdf" target="_blank" rel="noopener">CV ↓</a>
       </div>
     </div>
   </footer>
