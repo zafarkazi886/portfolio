@@ -20,6 +20,8 @@ Enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root
 
 Want to suggest a change? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## To do
+## Linked work
 
-- Replace the `href="#"` links marked `data-placeholder` with links to the project and case-study pages.
+- Bid Navigator: https://bid-navigator.vercel.app
+- Torque: https://torque-zafar.vercel.app
+- Case study PDFs: `assets/cases/`
