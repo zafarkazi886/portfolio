@@ -17,7 +17,7 @@
     const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
     if (atBottom) current = bands[bands.length - 1];
     nav.dataset.theme = current.dataset.theme || "light";
-    navLinks.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === `#${current.id}`));
+    navLinks.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === `#${current.dataset.nav || current.id}`));
   };
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
