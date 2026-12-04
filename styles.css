@@ -130,6 +130,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .nav.is-scrolled[data-theme="dark"] { background: rgba(15, 18, 13, .78); box-shadow: 0 1px 0 rgba(255, 255, 255, .06); }
 .nav.is-scrolled[data-theme="accent"] { background: rgba(198, 243, 107, .85); }
 .nav[data-theme="accent"] { --muted: #34421f; }
+/* Once scrolled, the nav is always a white bar with dark text so it stays readable on every section. */
+.nav.is-scrolled[data-theme] {
+  --ink: #11140f; --muted: #5f645a; --band-bg: #fff;
+  background: rgba(255, 255, 255, .94); box-shadow: 0 1px 0 rgba(0, 0, 0, .08);
+}
 
 .nav__inner { display: flex; align-items: center; justify-content: flex-end; height: 72px; }
 .nav__links { display: flex; align-items: center; gap: 28px; }
@@ -157,7 +162,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
   font-size: clamp(32px, 4.6vw, 64px);
   line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; max-width: 22ch;
 }
-.hero__title em { color: var(--accent-ink); }
+.band.hero { --band-bg: #e3f4c8; }
+.hero__title em {
+  font-family: inherit; font-style: normal; font-size: 1.15em; color: #fff;
+  text-shadow: 0 2px 12px rgba(47, 93, 10, .35), 0 1px 1px rgba(47, 93, 10, .45);
+}
 .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 48px; }
 .hero__scroll {
   display: inline-flex; align-items: center; gap: 12px; margin-top: 72px;
