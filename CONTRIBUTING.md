@@ -8,7 +8,7 @@ Thanks for helping improve this portfolio! Suggestions, fixes and design ideas a
 | --- | --- |
 | `index.html` | All text and sections (hero, projects, case studies, thesis, about, experience, education, contact) |
 | `styles.css` | Colours, fonts, spacing and layout (colours are variables at the top under `:root`) |
-| `script.js` | Menu, scroll animations, nav colour that follows each section |
+| `script.js` | Menu, scroll animations, active nav link that follows each section |
 | `assets/` | CV |
 
 ## How to suggest a change

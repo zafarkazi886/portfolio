@@ -114,27 +114,15 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .btn--light { background: var(--lime); color: #11140f; border-color: var(--lime); }
 .btn--light:hover { background: #d6f98f; }
 
-/* ---------- Nav (recolours itself to match the section underneath) ---------- */
+/* ---------- Nav: transparent, with white text on every section ---------- */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-  --ink: #11140f; --muted: #5f645a; --band-bg: var(--cream);
+  --ink: #fff; --muted: rgba(255, 255, 255, .82); --band-bg: var(--night);
   background: transparent;
-  transition: background .35s ease, box-shadow .35s ease;
 }
-.nav.is-scrolled {
-  background: rgba(244, 242, 236, .8);
-  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  box-shadow: 0 1px 0 rgba(0, 0, 0, .06);
-}
-.nav[data-theme="dark"] { --ink: #f1f3ea; --muted: #a3a998; --band-bg: var(--night); }
-.nav.is-scrolled[data-theme="dark"] { background: rgba(15, 18, 13, .78); box-shadow: 0 1px 0 rgba(255, 255, 255, .06); }
-.nav.is-scrolled[data-theme="accent"] { background: rgba(198, 243, 107, .85); }
-.nav[data-theme="accent"] { --muted: #34421f; }
-/* Once scrolled, the nav is always a white bar with dark text so it stays readable on every section. */
-.nav.is-scrolled[data-theme] {
-  --ink: #11140f; --muted: #5f645a; --band-bg: #fff;
-  background: rgba(255, 255, 255, .94); box-shadow: 0 1px 0 rgba(0, 0, 0, .08);
-}
+.nav__links a:not(.btn) { text-shadow: 0 1px 2px rgba(0, 0, 0, .45), 0 0 14px rgba(0, 0, 0, .25); }
+.nav .btn { box-shadow: 0 4px 14px -4px rgba(0, 0, 0, .35); }
+.nav__toggle span { box-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
 
 .nav__inner { display: flex; align-items: center; justify-content: flex-end; height: 72px; }
 .nav__links { display: flex; align-items: center; gap: 28px; }
@@ -162,9 +150,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
   font-size: clamp(32px, 4.6vw, 64px);
   line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; max-width: 22ch;
 }
-.band.hero { --band-bg: #e3f4c8; }
+.band.hero { --band-bg: #b2e04f; }
 .hero__title em {
-  font-family: inherit; font-style: normal; font-size: 1.15em; color: #fff;
+  font-family: inherit; font-style: normal; font-size: 1.15em; font-weight: 800; color: #fff;
   text-shadow: 0 2px 12px rgba(47, 93, 10, .35), 0 1px 1px rgba(47, 93, 10, .45);
 }
 .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 48px; }

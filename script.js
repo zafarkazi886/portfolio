@@ -6,7 +6,7 @@
   const bands = [...document.querySelectorAll(".band")];
   const navLinks = [...links.querySelectorAll('a[href^="#"]:not(.btn)')];
 
-  // Recolour the nav to match the section under it and highlight the current section's link.
+  // Highlight the nav link for the section currently on screen.
   const onScroll = () => {
     nav.classList.toggle("is-scrolled", window.scrollY > 8);
     const probe = nav.offsetHeight / 2;
